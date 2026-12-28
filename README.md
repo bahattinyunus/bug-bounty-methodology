@@ -1,5 +1,8 @@
 # 🎯 Bug-Bounty-Methodology
 
+> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
+> — **Bediüzzaman Said Nursî**
+
 Bu depo, siber güvenlik araştırmaları ve hata avcılığı (Bug Bounty) süreçlerimi sistematik bir düzene oturtmak için oluşturulmuş **kapsamlı bir metodoloji çerçevesi** ve **kişisel bilgi tabanıdır.**
 
 Buradaki temel amaç; dağınık test süreçlerinden kurtulup, keşiften (recon) raporlamaya kadar her adımı bir mühendislik disipliniyle yönetmek ve profesyonel bir güvenlik zihniyeti (security mindset) geliştirmektir.
